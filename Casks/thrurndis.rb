@@ -1,6 +1,6 @@
 cask "thrurndis" do
-  version "0.4.1"
-  sha256 "addf4be2091c179ee260752356275eb3906c310858244990f4060eabeda97100"
+  version "0.4.2"
+  sha256 "ca1b9de381cc33ff1392b8a99fa53084f1b9842719ad8a9dcef957e4ca529176"
 
   url "https://github.com/Afcoo/ThruRNDIS/releases/download/v#{version}/ThruRNDIS-#{version}.dmg"
   name "ThruRNDIS"
